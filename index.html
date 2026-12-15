@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1">
+
+    <title>Michele Tortora | Theoretical Physics</title>
+
+    <style>
+        body {
+            font-family: Georgia, serif;
+            max-width: 800px;
+            margin: 70px auto;
+            padding: 0 25px;
+            line-height: 1.7;
+            color: #333;
+        }
+
+        h1 {
+            font-size: 40px;
+            margin-bottom: 0;
+            color: #183153;
+        }
+
+        h2 {
+            color: #183153;
+            border-bottom: 1px solid #ddd;
+            padding-bottom: 5px;
+            margin-top: 40px;
+        }
+
+        a {
+            color: #1769aa;
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        nav {
+            margin: 25px 0;
+        }
+
+        nav a {
+            margin-right: 20px;
+        }
+
+        .subtitle {
+            color: #666;
+            font-size: 19px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Michele Tortora</h1>
+
+    <div class="subtitle">
+        PhD Student in Theoretical Particle Physics<br>
+        SISSA, Trieste, Italy
+    </div>
+
+    <nav>
+        <a href="#about">About</a>
+        <a href="#research">Research</a>
+        <a href="#publications">Publications</a>
+        <a href="CV_MT.pdf">CV</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <h2 id="about">About me</h2>
+
+    <p>
+        I am a PhD candidate in theoretical physics at
+        the International School for Advanced Studies
+        (SISSA) in Trieste, Italy.
+    </p>
+
+    <h2 id="research">Research</h2>
+
+    <p>
+        My research interests include quantum field theory
+        quantum information and quantum gravity.
+    </p>
+
+    <h2 id="publications">Publications</h2>
+
+    <p>
+        My complete publication list is available on
+        <a href="https://inspirehep.net/authors/2918989">INSPIRE</a>.
+    </p>
+
+    <h2 id="contact">Contact</h2>
+
+    <p>
+        SISSA<br>
+        Via Bonomea 265<br>
+        34136 Trieste, Italy
+    </p>
+
+
+  <p>
+    Email: <span id="email">mitorto [at] sissa [dot] it</span>
+</p>
+
+<script>
+    const user = "mitorto";
+    const domain = "sissa";
+    const extension = "it";
+
+    const address = user + "@" + domain + "." + extension;
+
+    const link = document.createElement("a");
+    link.href = "mailto:" + address;
+    link.textContent = address;
+
+    document.getElementById("email").replaceChildren(link);
+</script>
+   
+
+</body>
+</html>
