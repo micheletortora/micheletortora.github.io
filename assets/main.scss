@@ -21,6 +21,14 @@
   text-align: center;
 }
 
+
+
+.page-content p {
+  text-align: justify;
+  -webkit-hyphens: auto;
+  hyphens: auto;
+}
+
 .about-photo img {
   max-width: 120%;
   height: auto;
