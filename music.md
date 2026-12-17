@@ -77,11 +77,10 @@ You can listen to our music on the following platforms:
 }
 </style>
 
-<!-- Optional band photograph -->
 
-<!--{% if site.static_files | where: "path", "/assets/images/discozodiac.jpg" | first %}
-<img src="{{ '/assets/images/discozodiac.jpg' | relative_url }}"
+
+<img src="{{ '/assets/images/discozodiac.png' | relative_url }}"
      alt="Disco Zodiac"
      style="display: block; width: 100%; max-width: 600px;
             margin: 30px auto; border-radius: 8px;">
-{% endif %}-->
+
