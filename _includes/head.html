@@ -1,3 +1,15 @@
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+      document.querySelectorAll(".site-nav a").forEach(function (link) {
+        if (link.textContent.trim() === "CV") {
+          link.href = "{{ '/assets/CV_MT_link.pdf' | relative_url }}";
+          link.target = "_blank";
+          link.rel = "noopener noreferrer";
+        }
+      });
+    });
+  </script>
+
 <head>
 
   <meta charset="utf-8">
