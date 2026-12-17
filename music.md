@@ -78,9 +78,11 @@ You can listen to our music on the following platforms:
 </style>
 
 
-
 <img src="{{ '/assets/images/discozodiac.png' | relative_url }}"
      alt="Disco Zodiac"
-     style="display: block; width: 100%; max-width: 600px;
-            margin: 30px auto; border-radius: 8px;">
+     style="display: block;
+            width: 100%;
+            height: auto;
+            margin: 30px auto;
+            border-radius: 8px;">
 
