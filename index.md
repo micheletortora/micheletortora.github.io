@@ -14,11 +14,8 @@ title: About Me
 symmeries and their mathematical structures, non-topological extended objects in quantum
 theories, and more.
 
- My research interests include 
-  <!--My current research lies in the broad area of **topological aspects of quantum field theory**. From the physics side, I'm interested in the interplay between topology and symmetries, a topic that has developed rapidly in recent years. From the mathematics side, I'm interested in the structure of topological invariants obtained from TQFTs.-->
 
-
-  You can contact me by email at `jquentar (at) sissa (dot) it`, and check out my research papers on [iNSPIRE HEP](https://inspirehep.net/authors/3092430).
+  You can contact me by email at `mitorto (at) sissa (dot) it`, and check out my research papers on [iNSPIRE HEP](https://inspirehep.net/authors/2918989).
 
   </div> 
   <div class="about-photo"> 
@@ -28,8 +25,3 @@ theories, and more.
 
 <br>
 
-<!--## Check out my research papers:
-
-- [iNSPIRE HEP](https://inspirehep.net/authors/3092430)
-- [arXiv](https://arxiv.org/search/hep-th?searchtype=author&query=Quenta-Raygada,+J)
--->
