@@ -29,17 +29,6 @@ You can listen to our music on the following platforms:
     Amazon Music
   </a>
 
-  <a href="https://www.deezer.com/search/Disco%20Zodiac"
-     target="_blank" rel="noopener">
-    <img src="https://cdn.simpleicons.org/deezer/A238FF" alt="">
-    Deezer
-  </a>
-
-  <a href="https://music.youtube.com/search?q=Disco+Zodiac"
-     target="_blank" rel="noopener">
-    <img src="https://cdn.simpleicons.org/youtubemusic/FF0000" alt="">
-    YouTube Music
-  </a>
 
 </div>
 
