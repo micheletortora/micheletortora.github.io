@@ -8,7 +8,7 @@ title: About Me
 <div class="about-container"> 
   <div class="about-text" markdown="1">
     
-  Hi! I'm **Michele Tortora**, a PhD student in Theoretical Particle Physics at [SISSA](https://www.sissa.it/tpp/), supervised by Francesco Benini. I'm originally from Rome, where I obtained my bachelor's and master's degrees in Physics from [Sapienza University of Rome](https://www.phys.uniroma1.it/en).
+  Hi! I'm **Michele Tortora**, a PhD student in Theoretical Particle Physics at [SISSA](https://old.sissa.it/tpp/members.php%3FID=9108.html), supervised by Francesco Benini. I'm originally from Rome, where I obtained my bachelor's and master's degrees in Physics from [Sapienza University of Rome](https://www.phys.uniroma1.it/en).
 
   My current research focuses on formal aspects of **quantum field theory** and **quantum gravity**, which I approach combining mathematical precision with physical understanding of the questions at hand. My research interests include quantum information and holography, generalized
 symmetries and their mathematical structures, non-topological extended objects in quantum
