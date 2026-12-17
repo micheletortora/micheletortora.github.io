@@ -19,7 +19,7 @@ theories, and more.
 
   </div> 
   <div class="about-photo"> 
-    <img src="{{ '/assets/images/photosissa.jfif' | relative_url }}" alt="Me"> 
+    <img src="{{ '/assets/images/photosissa.jpeg' | relative_url }}" alt="Me"> 
   </div> 
 </div>
 
