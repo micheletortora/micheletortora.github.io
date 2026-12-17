@@ -11,7 +11,7 @@ You can listen to our music on the following platforms:
 
 <div class="music-links">
 
-  <a href="https://open.spotify.com/search/Disco%20Zodiac"
+  <a href="https://open.spotify.com/intl-it/artist/0jrSbyn1vfyatU3iBJVhPb"
      target="_blank" rel="noopener">
     <img src="https://cdn.simpleicons.org/spotify/1DB954" alt="">
     Spotify
