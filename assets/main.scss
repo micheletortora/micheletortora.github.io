@@ -1,0 +1,134 @@
+---
+---
+
+@import "{{ site.theme }}";
+
+/* About Me two-column layout */
+
+.about-container {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 40px;
+  align-items: start;
+}
+
+.about-text {
+  min-width: 0;
+  font-size: 16px;
+}
+.about-photo {
+  text-align: center;
+}
+
+.about-photo img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+
+/* On small screens stack the columns */
+
+@media screen and (max-width: 600px) {
+  .about-container {
+    grid-template-columns: 1fr;
+  }
+
+  .about-photo {
+    order: 1;
+  }
+}
+
+/* Make wide display equations scroll horizontally on small screens */
+
+@media screen and (max-width: 600px) {
+  mjx-container[display="true"] {
+  display: block;
+  max-width: 100%;
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding: 5px 0;
+  }
+}
+
+.research-item {
+display: grid;
+grid-template-columns: 2fr 1fr;
+gap: 40px;
+align-items: start;
+margin-bottom: 50px;
+}
+
+.research-text {
+min-width: 0;
+font-size: 0.9em;
+}
+
+.research-image {
+text-align: center;
+}
+
+.research-image img {
+max-width: 100%;
+height: auto;
+border-radius: 8px;
+}
+
+@media screen and (max-width: 600px) {
+.research-item {
+grid-template-columns: 1fr;
+}
+
+.research-image {
+order: 1;
+}
+}
+
+@media screen and (min-width: 601px) {
+  .page-content p {
+    text-align: justify;
+  }
+}
+
+.centered-box {
+  max-width: 700px;
+  margin: 20px auto;
+  padding: 15px 20px;
+  text-align: center;
+  background-color: #f0f0f0;
+  border-radius: 5px;
+}
+
+.centered-box p {
+  margin: 0 !important;
+  text-align: center !important;
+}
+
+.post-image {
+  display: block;
+  width: auto;
+  max-width: 100%;
+  height: auto;
+  margin: 20px auto !important;
+}
+
+/* Footer: text links row + copyright / last updated */
+
+.footer-wrapper {
+  text-align: center;
+}
+
+.footer-links {
+  margin: 0 0 6px 0 !important;
+  text-align: center !important;
+}
+
+.footer-meta {
+  margin: 0 !important;
+  font-size: 0.85em;
+  color: #828282;
+  text-align: center !important;
+}
+
+.footer-sep {
+  margin: 0 6px;
+}
