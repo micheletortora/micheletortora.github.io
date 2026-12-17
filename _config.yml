@@ -1,0 +1,23 @@
+title: "Michele Tortora" 
+description: "My personal website" 
+theme: minima
+
+author: "Michele Tortora" 
+
+header_pages:
+  - index.md
+  - research.md
+  - cv.md
+  - talks.md
+  - photography.md
+  
+markdown: kramdown
+
+# Footer links (rendered by _includes/footer.html), separated by bullets.
+footer_links:
+  - name: "arXiv"
+    url: "https://arxiv.org/search/hep-th?searchtype=author&query=Tortora,+M"
+  - name: "iNSPIRE"
+    url: "https://inspirehep.net/authors/2918989"
+  - name: "ORCID"
+    url: "https://orcid.org/0009-0003-1434-8761"
