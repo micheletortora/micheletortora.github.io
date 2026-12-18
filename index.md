@@ -16,8 +16,9 @@ My research focuses on formal aspects of **quantum field theory** and **quantum 
 My interests include quantum information and holography, generalized symmetries and their underlying mathematical structures, and non-topological extended objects in quantum theories.
 
 Outside physics, I also enjoy [music]({{ '/music.html' | relative_url }}) and [photography]({{ '/photography.html' | relative_url }}).
-
-  </div>
+Feel free to get in touch at
+<span id="email">mitorto (at) sissa (dot) it</span>.
+</div>
 
   <div class="about-photo">
     <img src="{{ '/assets/images/photosissa.jpeg' | relative_url }}"
@@ -26,12 +27,6 @@ Outside physics, I also enjoy [music]({{ '/music.html' | relative_url }}) and [p
 
 </div>
 
-<div class="contact-section">
-
-  Feel free to get in touch at
-  <span id="email">mitorto (at) sissa (dot) it</span>.
-
-</div>
 
 <style>
 
