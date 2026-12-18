@@ -25,9 +25,9 @@ A complete list of my publications is available on
 
   <article class="research-paper">
 
-    <div class="paper-date">
+    <!--<div class="paper-date">
       December 2026
-    </div>
+    </div>-->
 
     <h3 class="paper-title">
       Entanglement asymmetry from replica wormholes
