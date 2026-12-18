@@ -415,8 +415,6 @@ A complete list of my publications is available on
 
 // Retrieve original abstracts from INSPIRE
 
-<script>
-
 document.querySelectorAll(".paper-abstract").forEach(details => {
 
   const id = details.dataset.inspire;
