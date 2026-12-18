@@ -203,7 +203,15 @@ A complete list of my publications is available on
      <summary>Summary</summary>
 
       <div class="abstract-text">
-       
+        We investigate the emergence of additional discrete
+        symmetries in four-dimensional Maxwell theory when
+        its partition function factorizes holomorphically.
+        These symmetries act on a restricted set of flux
+        configurations and can exhibit 't Hooft anomalies.
+        We study their non-invertible generalizations and
+        explain how anomalous symmetries can account for
+        zeros of the partition function at regular points
+        of the conformal manifold.
       </div>
 
     </details>
@@ -435,22 +443,18 @@ A complete list of my publications is available on
 
 // Retrieve original abstracts from INSPIRE
 
+<script>
+
 document.querySelectorAll(".paper-abstract").forEach(details => {
 
   const id = details.dataset.inspire;
   const text = details.querySelector(".abstract-text");
   const label = details.querySelector("summary");
 
-  let loaded = false;
-  let loading = false;
+  label.textContent = "Abstract";
+  text.textContent = "Loading abstract…";
 
-  label.textContent = "Summary";
-
-  details.addEventListener("toggle", async () => {
-
-    if (!details.open || loaded || loading) return;
-
-    loading = true;
+  async function loadAbstract() {
 
     try {
 
@@ -458,7 +462,7 @@ document.querySelectorAll(".paper-abstract").forEach(details => {
         `https://inspirehep.net/api/literature/${id}?fields=abstracts`
       );
 
-      if (!response.ok) throw new Error("INSPIRE unavailable");
+      if (!response.ok) throw new Error();
 
       const data = await response.json();
 
@@ -468,32 +472,27 @@ document.querySelectorAll(".paper-abstract").forEach(details => {
         abstracts.find(item => item.source === "arXiv")
         || abstracts[0];
 
-      if (abstract && abstract.value) {
+      if (!abstract || !abstract.value) throw new Error();
 
-        text.textContent = abstract.value;
-        label.textContent = "Abstract";
+      text.textContent = abstract.value;
 
-        loaded = true;
-
-        // Render mathematical expressions using MathJax
-
-        if (window.MathJax && window.MathJax.typesetPromise) {
-          await MathJax.typesetPromise([text]);
-        }
-
+      if (window.MathJax && window.MathJax.typesetPromise) {
+        await MathJax.typesetPromise([text]);
       }
 
     } catch (error) {
 
-      console.warn("Using local research summary.", error);
-
-    } finally {
-
-      loading = false;
+      text.innerHTML =
+        `<a href="https://inspirehep.net/literature/${id}"
+            target="_blank" rel="noopener">
+          Read the abstract on INSPIRE
+        </a>`;
 
     }
 
-  });
+  }
+
+  loadAbstract();
 
 });
 
