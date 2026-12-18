@@ -200,19 +200,7 @@ A complete list of my publications is available on
 
     <details class="paper-abstract" data-inspire="2916569">
 
-     /* <summary>Summary</summary>
-
-      <div class="abstract-text">
-        We investigate the emergence of additional discrete
-        symmetries in four-dimensional Maxwell theory when
-        its partition function factorizes holomorphically.
-        These symmetries act on a restricted set of flux
-        configurations and can exhibit 't Hooft anomalies.
-        We study their non-invertible generalizations and
-        explain how anomalous symmetries can account for
-        zeros of the partition function at regular points
-        of the conformal manifold.
-      </div>*/
+     
 
     </details>
 
