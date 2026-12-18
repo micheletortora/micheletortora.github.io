@@ -49,7 +49,7 @@ Feel free to get in touch at
 }
 
 .about-photo {
-  flex: 0 0 200px;
+  flex: 0 0 280px;
 }
 
 .about-photo img {
