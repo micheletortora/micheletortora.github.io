@@ -1,6 +1,6 @@
 ---
 layout: default
-title: Vertex Run
+title: Running
 permalink: /game/
 ---
 {% raw %}
