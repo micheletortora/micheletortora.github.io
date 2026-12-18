@@ -61,22 +61,13 @@ A complete list of my publications is available on
 
     </div>
 
-    <details class="paper-abstract" data-inspire="3237331">
+   <details class="paper-abstract" data-inspire="3237331">
 
-      <summary>Abstract</summary>
+  <summary>Abstract</summary>
 
-      <div class="abstract-text">
-        We study the nonperturbative violation of global
-        symmetries in quantum gravity through the entanglement
-        asymmetry of Hawking radiation in Jackiw–Teitelboim
-        gravity. We find that replica wormholes generate a
-        nonzero asymmetry after the Page time, despite the
-        perturbative $U(1)$ symmetry of the theory. We derive
-        an island prescription for symmetry-averaged states
-        and investigate its geometric interpretation.
-      </div>
+  <div class="abstract-text"></div>
 
-    </details>
+  </details>
 
   </article>
 
@@ -126,21 +117,11 @@ A complete list of my publications is available on
 
     <details class="paper-abstract" data-inspire="3237119">
 
-      <summary>Abstract</summary>
+  <summary>Abstract</summary>
 
-      <div class="abstract-text">
-        We investigate how 't Hooft anomalies constrain
-        symmetries on monodromy defects and can enforce
-        spontaneous symmetry breaking. Focusing on
-        three-dimensional theories of Majorana fermions,
-        we study the consequences of time-reversal anomalies
-        for fermion-parity twist defects. We uncover an
-        unconventional scattering mechanism involving
-        twisted sectors and explore applications to gauge
-        theories and crosscap defects.
-      </div>
+  <div class="abstract-text"></div>
 
-    </details>
+  </details>
 
   </article>
 
@@ -200,21 +181,12 @@ A complete list of my publications is available on
 
     <details class="paper-abstract" data-inspire="2916569">
 
-     <summary>Summary</summary>
+     
+  <summary>Abstract</summary>
 
-      <div class="abstract-text">
-        We investigate the emergence of additional discrete
-        symmetries in four-dimensional Maxwell theory when
-        its partition function factorizes holomorphically.
-        These symmetries act on a restricted set of flux
-        configurations and can exhibit 't Hooft anomalies.
-        We study their non-invertible generalizations and
-        explain how anomalous symmetries can account for
-        zeros of the partition function at regular points
-        of the conformal manifold.
-      </div>
+  <div class="abstract-text"></div>
 
-    </details>
+  </details>
 
   </article>
 
