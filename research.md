@@ -200,7 +200,7 @@ A complete list of my publications is available on
 
     <details class="paper-abstract" data-inspire="2916569">
 
-      <summary>Abstract</summary>
+     /* <summary>Summary</summary>
 
       <div class="abstract-text">
         We investigate the emergence of additional discrete
@@ -212,7 +212,7 @@ A complete list of my publications is available on
         explain how anomalous symmetries can account for
         zeros of the partition function at regular points
         of the conformal manifold.
-      </div>
+      </div>*/
 
     </details>
 
