@@ -8,9 +8,9 @@ header_pages:
   - index.md
   - research.md
   - cv.md
-  - talks.md
   - music.md
   - photography.md
+  - game.md
   
 markdown: kramdown
 
