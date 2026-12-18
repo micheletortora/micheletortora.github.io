@@ -7,7 +7,7 @@ title: Music
 
 I play piano and keyboards in the band **Disco Zodiac**. We released our debut album, *RetroPop*, in 2021 and the single *Libellula* in 2024.
 
-You can listen to our music on the following platforms:
+<p style="text-align: center;">Have a listen!</p>
 
 <div class="music-links">
 
