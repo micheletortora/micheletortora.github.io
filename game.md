@@ -1,6 +1,6 @@
 ---
 layout: default
-title: Bremsstrahlung
+title: Games
 permalink: /game/
 ---
 {% raw %}
