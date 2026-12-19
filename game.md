@@ -6,7 +6,7 @@ permalink: /game/
 {% raw %}
 <div id="vertex-run" lang="en" markdown="0">
   <div class="vr-head">
-    <h1>Vertex Run</h1>
+    <h1>Run</h1>
     <div class="vr-points">
       <span>Cleared <b id="vr-score">00</b></span>
       <span>Best <b id="vr-best">00</b></span>
